@@ -112,7 +112,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 		}
 		if (event.data?.type === 'studio:preview:login') {
 			if (!hostOrigin || event.origin !== hostOrigin || location.pathname.split('/').some((part) => ['wp-admin', 'wp-login.php', 'wp-signup.php', 'wp-activate.php'].includes(part))) return;
-			const login = new URL(window.studioAutoLoginUrl || '/studio-auto-login', location.href);
+			const login = new URL('/studio-auto-login', location.href);
 			login.searchParams.set('redirect_to', location.href);
 			location.assign(login.toString());
 			return;
@@ -1133,7 +1133,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
             <div class="relative aspect-[16/10] overflow-hidden bg-surface-container">
               <img alt="Zhejiang University International Innovation Institute"
                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
-                src="/wp-content/uploads/2026/11/case_32_1-1024x768.jpg">
+                src="/wp-content/uploads/2026/12/case-29-main-1024x683.jpg">
               <div class="absolute inset-0 bg-gradient-to-t from-[#0d1b2a] via-[#0d1b2a]/30 to-transparent"></div>
               <div class="absolute bottom-6 left-6 right-6 text-white space-y-2">
                 <h3 class="font-headline-lg text-headline-lg tracking-tight text-white font-bold">
@@ -1156,7 +1156,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
             <div class="relative aspect-square lg:aspect-[4/5] overflow-hidden bg-surface-container">
               <img alt="Yuyao Yuandong High-Tech Enterprise Park"
                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
-                src="/wp-content/uploads/2026/11/case_31_1.jpg">
+                src="/wp-content/uploads/2026/12/case-28-main-1024x430.jpg">
               <div class="absolute inset-0 bg-gradient-to-t from-[#0d1b2a] via-[#0d1b2a]/30 to-transparent"></div>
               <div class="absolute bottom-6 left-6 right-6 text-white space-y-2">
                 <h3 class="font-headline-md text-headline-md text-white font-bold">Yuyao Yuandong High-Tech Enterprise Park</h3>

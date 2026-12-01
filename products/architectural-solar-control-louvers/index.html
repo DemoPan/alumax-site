@@ -117,7 +117,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 		}
 		if (event.data?.type === 'studio:preview:login') {
 			if (!hostOrigin || event.origin !== hostOrigin || location.pathname.split('/').some((part) => ['wp-admin', 'wp-login.php', 'wp-signup.php', 'wp-activate.php'].includes(part))) return;
-			const login = new URL(window.studioAutoLoginUrl || '/studio-auto-login', location.href);
+			const login = new URL('/studio-auto-login', location.href);
 			login.searchParams.set('redirect_to', location.href);
 			location.assign(login.toString());
 			return;
@@ -794,7 +794,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
             action="/wp-admin/admin-post.php">
             <input type="hidden" name="action" value="alumax_inquiry">
             <input type="hidden" name="inquiry_page" value="Architectural Solar Control Louvers">
-            <input type="hidden" id="alumax_inquiry_nonce" name="alumax_inquiry_nonce" value="98ad31649d" /><input type="hidden" name="_wp_http_referer" value="/products/architectural-solar-control-louvers/" />            <div style="position:absolute;left:-9999px;top:-9999px;" aria-hidden="true">
+            <input type="hidden" id="alumax_inquiry_nonce" name="alumax_inquiry_nonce" value="32964fee19" /><input type="hidden" name="_wp_http_referer" value="/products/architectural-solar-control-louvers/" />            <div style="position:absolute;left:-9999px;top:-9999px;" aria-hidden="true">
               <input type="text" name="inquiry_website" tabindex="-1" autocomplete="off">
             </div>
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -952,7 +952,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 <script>
 document.addEventListener('DOMContentLoaded', function () {
   if (!window.jspdf) return;
-  var DATA = {"product":"Architectural Solar Control Louvers","date":"2026-11-27","eyebrow":"Technical Specifications","title":"Product Parameters","tableTitle":"Solar Control Louvers Engineering Specifications","tableRef":"AMCA 500-L \/ EN 13030","rows":[["Extrusion Material Alloy","Architectural Extruded Aluminum Alloy AA6063-T6 \/ AA6063-T5"],["Blade Profile Typologies","S-Blade (Rain-Defense), Aerofoil \/ Airfoil (Sunshade), Acoustic Perforated"],["Standard Blade Depths","100 mm, 150 mm, 200 mm, 300 mm, 450 mm (Custom up to 600 mm)"],["Extrusion Wall Thickness","2.0 mm to 3.0 mm heavy-wall structural profiles"],["Nominal Free Area Ratio","50% to 60% nominal free area (AMCA 500-L certified)"],["Water Penetration Rating","Class A under EN 13030 (99.8% water rejection at 13 m\/s wind & 75 mm\/h rain)"],["Structural Wind Resistance","ASTM E330 tested up to \u00b14.80 kPa hurricane design load"],["Max Blade Span Capability","Up to 3,500 mm unsupported span \/ Continuous spliced span up to 6,000 mm"],["Concealed Mounting Substructure","Concealed extruded 6063-T6 structural stringer brackets with anti-vibration EPDM pads"],["Thermal Expansion Relief","Integrated expansion splices accommodating up to 6mm movement per 3-meter section"],["Surface Finish Specification","70% PVDF (3-coat \u2265 35\u03bcm), Powder Coat (\u2265 60\u03bcm), or Class I Anodized (\u2265 25\u03bcm)"],["Design Service Life","30-Year Fluoropolymer Performance Guarantee against blistering, peeling, and corrosion"]],"cards":[]};
+  var DATA = {"product":"Architectural Solar Control Louvers","date":"2026-12-01","eyebrow":"Technical Specifications","title":"Product Parameters","tableTitle":"Solar Control Louvers Engineering Specifications","tableRef":"AMCA 500-L \/ EN 13030","rows":[["Extrusion Material Alloy","Architectural Extruded Aluminum Alloy AA6063-T6 \/ AA6063-T5"],["Blade Profile Typologies","S-Blade (Rain-Defense), Aerofoil \/ Airfoil (Sunshade), Acoustic Perforated"],["Standard Blade Depths","100 mm, 150 mm, 200 mm, 300 mm, 450 mm (Custom up to 600 mm)"],["Extrusion Wall Thickness","2.0 mm to 3.0 mm heavy-wall structural profiles"],["Nominal Free Area Ratio","50% to 60% nominal free area (AMCA 500-L certified)"],["Water Penetration Rating","Class A under EN 13030 (99.8% water rejection at 13 m\/s wind & 75 mm\/h rain)"],["Structural Wind Resistance","ASTM E330 tested up to \u00b14.80 kPa hurricane design load"],["Max Blade Span Capability","Up to 3,500 mm unsupported span \/ Continuous spliced span up to 6,000 mm"],["Concealed Mounting Substructure","Concealed extruded 6063-T6 structural stringer brackets with anti-vibration EPDM pads"],["Thermal Expansion Relief","Integrated expansion splices accommodating up to 6mm movement per 3-meter section"],["Surface Finish Specification","70% PVDF (3-coat \u2265 35\u03bcm), Powder Coat (\u2265 60\u03bcm), or Class I Anodized (\u2265 25\u03bcm)"],["Design Service Life","30-Year Fluoropolymer Performance Guarantee against blistering, peeling, and corrosion"]],"cards":[]};
   // jsPDF default font only supports Latin-1; lazy load CJK font if needed
   var FONT_URL = 'https://cdn.jsdelivr.net/gh/StellarCN/scp_zh@master/fonts/SimHei.ttf';
   var fontPromise = null;

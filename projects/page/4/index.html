@@ -113,7 +113,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 		}
 		if (event.data?.type === 'studio:preview:login') {
 			if (!hostOrigin || event.origin !== hostOrigin || location.pathname.split('/').some((part) => ['wp-admin', 'wp-login.php', 'wp-signup.php', 'wp-activate.php'].includes(part))) return;
-			const login = new URL(window.studioAutoLoginUrl || '/studio-auto-login', location.href);
+			const login = new URL('/studio-auto-login', location.href);
 			login.searchParams.set('redirect_to', location.href);
 			location.assign(login.toString());
 			return;
@@ -445,7 +445,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
                 <div class="case-card bg-surface-container-lowest flex flex-col justify-between shadow-sm hover:shadow-md transition-all duration-300 group">
           <div class="case-card-body">
             <div class="case-card-media relative overflow-hidden aspect-[16/10]">
-              <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Anhui Grand Provincial Arts Center" src="/wp-content/uploads/2026/11/real_photo_02_anhui_arts.jpg">
+              <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Anhui Grand Provincial Arts Center" src="/wp-content/uploads/2026/12/case-02-main.jpg">
                             <div class="absolute top-3 left-3 bg-primary-container text-on-primary font-label-sm text-label-sm px-2.5 py-1 uppercase">Solid Aluminum Cladding</div>
                             <div class="absolute top-3 right-3 bg-surface-container-lowest/90 backdrop-blur text-primary font-label-sm text-label-sm px-2.5 py-1">2022 // HEFEI, ANHUI</div>
             </div>
@@ -484,7 +484,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
                 <div class="case-card bg-surface-container-lowest flex flex-col justify-between shadow-sm hover:shadow-md transition-all duration-300 group">
           <div class="case-card-body">
             <div class="case-card-media relative overflow-hidden aspect-[16/10]">
-              <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Anhui University Life Sciences Research Complex" src="/wp-content/uploads/2026/11/real_photo_01_anhui_univ.jpg">
+              <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Anhui University Life Sciences Research Complex" src="/wp-content/uploads/2026/12/case-01-main-1024x765.jpg">
                             <div class="absolute top-3 left-3 bg-primary-container text-on-primary font-label-sm text-label-sm px-2.5 py-1 uppercase">Solid Aluminum Cladding</div>
                             <div class="absolute top-3 right-3 bg-surface-container-lowest/90 backdrop-blur text-primary font-label-sm text-label-sm px-2.5 py-1">2023 // HEFEI, ANHUI</div>
             </div>

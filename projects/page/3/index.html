@@ -113,7 +113,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 		}
 		if (event.data?.type === 'studio:preview:login') {
 			if (!hostOrigin || event.origin !== hostOrigin || location.pathname.split('/').some((part) => ['wp-admin', 'wp-login.php', 'wp-signup.php', 'wp-activate.php'].includes(part))) return;
-			const login = new URL(window.studioAutoLoginUrl || '/studio-auto-login', location.href);
+			const login = new URL('/studio-auto-login', location.href);
 			login.searchParams.set('redirect_to', location.href);
 			location.assign(login.toString());
 			return;
@@ -445,7 +445,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
                 <div class="case-card bg-surface-container-lowest flex flex-col justify-between shadow-sm hover:shadow-md transition-all duration-300 group">
           <div class="case-card-body">
             <div class="case-card-media relative overflow-hidden aspect-[16/10]">
-              <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Feixi East China Horticultural Expo &#038; Flower City" src="/wp-content/uploads/2026/11/real_photo_06_feixi_flower-1024x393.jpg">
+              <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Feixi East China Horticultural Expo &#038; Flower City" src="/wp-content/uploads/2026/12/case-11-main.jpg">
                             <div class="absolute top-3 left-3 bg-primary-container text-on-primary font-label-sm text-label-sm px-2.5 py-1 uppercase">Solid Aluminum Cladding</div>
                             <div class="absolute top-3 right-3 bg-surface-container-lowest/90 backdrop-blur text-primary font-label-sm text-label-sm px-2.5 py-1">2022 // FEIXI, ANHUI</div>
             </div>
@@ -484,7 +484,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
                 <div class="case-card bg-surface-container-lowest flex flex-col justify-between shadow-sm hover:shadow-md transition-all duration-300 group">
           <div class="case-card-body">
             <div class="case-card-media relative overflow-hidden aspect-[16/10]">
-              <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Huzhou Rail Transit Operations &#038; Infrastructure Facility" src="/wp-content/uploads/2026/11/news_img_04_d5e60d34.jpg">
+              <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Huzhou Rail Transit Operations &#038; Infrastructure Facility" src="/wp-content/uploads/2026/12/case-10-main-1024x765.jpg">
                             <div class="absolute top-3 left-3 bg-primary-container text-on-primary font-label-sm text-label-sm px-2.5 py-1 uppercase">Solid Aluminum Cladding</div>
                             <div class="absolute top-3 right-3 bg-surface-container-lowest/90 backdrop-blur text-primary font-label-sm text-label-sm px-2.5 py-1">2023 // HUZHOU, ZHEJIANG</div>
             </div>
@@ -523,7 +523,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
                 <div class="case-card bg-surface-container-lowest flex flex-col justify-between shadow-sm hover:shadow-md transition-all duration-300 group">
           <div class="case-card-body">
             <div class="case-card-media relative overflow-hidden aspect-[16/10]">
-              <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Hongda Kunlunyin Luxury Architectural Residences" src="/wp-content/uploads/2026/11/real_photo_12_kunlunyin.jpg">
+              <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Hongda Kunlunyin Luxury Architectural Residences" src="/wp-content/uploads/2026/12/case-09-main-1024x602.jpg">
                             <div class="absolute top-3 left-3 bg-primary-container text-on-primary font-label-sm text-label-sm px-2.5 py-1 uppercase">Solid Aluminum Cladding</div>
                             <div class="absolute top-3 right-3 bg-surface-container-lowest/90 backdrop-blur text-primary font-label-sm text-label-sm px-2.5 py-1">2023 // LU&#039;AN, ANHUI</div>
             </div>
@@ -562,7 +562,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
                 <div class="case-card bg-surface-container-lowest flex flex-col justify-between shadow-sm hover:shadow-md transition-all duration-300 group">
           <div class="case-card-body">
             <div class="case-card-media relative overflow-hidden aspect-[16/10]">
-              <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="New Oriental Education Global Headquarters Hefei" src="/wp-content/uploads/2026/11/real_photo_10_new_oriental-1024x676.jpg">
+              <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="New Oriental Education Global Headquarters Hefei" src="/wp-content/uploads/2026/12/case-08-main-1024x682.jpg">
                             <div class="absolute top-3 left-3 bg-primary-container text-on-primary font-label-sm text-label-sm px-2.5 py-1 uppercase">Solid Aluminum Cladding</div>
                             <div class="absolute top-3 right-3 bg-surface-container-lowest/90 backdrop-blur text-primary font-label-sm text-label-sm px-2.5 py-1">2022 // HEFEI, ANHUI</div>
             </div>
@@ -601,7 +601,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
                 <div class="case-card bg-surface-container-lowest flex flex-col justify-between shadow-sm hover:shadow-md transition-all duration-300 group">
           <div class="case-card-body">
             <div class="case-card-media relative overflow-hidden aspect-[16/10]">
-              <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Hefei High-Tech R&#038;D Science Laboratory Complex" src="/wp-content/uploads/2026/11/news_img_05_12720513.jpg">
+              <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Hefei High-Tech R&#038;D Science Laboratory Complex" src="/wp-content/uploads/2026/12/case-07-main.jpg">
                             <div class="absolute top-3 left-3 bg-primary-container text-on-primary font-label-sm text-label-sm px-2.5 py-1 uppercase">Solid Aluminum Cladding</div>
                             <div class="absolute top-3 right-3 bg-surface-container-lowest/90 backdrop-blur text-primary font-label-sm text-label-sm px-2.5 py-1">2023 // HEFEI, ANHUI</div>
             </div>
@@ -640,7 +640,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
                 <div class="case-card bg-surface-container-lowest flex flex-col justify-between shadow-sm hover:shadow-md transition-all duration-300 group">
           <div class="case-card-body">
             <div class="case-card-media relative overflow-hidden aspect-[16/10]">
-              <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Hefei Binhu International Financial Center" src="/wp-content/uploads/2026/11/case_08_1-1024x552.jpg">
+              <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Hefei Binhu International Financial Center" src="/wp-content/uploads/2026/12/case-06-main-1024x767.jpg">
                             <div class="absolute top-3 left-3 bg-primary-container text-on-primary font-label-sm text-label-sm px-2.5 py-1 uppercase">Solid Aluminum Cladding</div>
                             <div class="absolute top-3 right-3 bg-surface-container-lowest/90 backdrop-blur text-primary font-label-sm text-label-sm px-2.5 py-1">2022 // HEFEI, ANHUI</div>
             </div>
@@ -679,7 +679,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
                 <div class="case-card bg-surface-container-lowest flex flex-col justify-between shadow-sm hover:shadow-md transition-all duration-300 group">
           <div class="case-card-body">
             <div class="case-card-media relative overflow-hidden aspect-[16/10]">
-              <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Hangzhou Mianbeili Historic Waterfront Cultural Complex" src="/wp-content/uploads/2026/11/real_photo_07_mianbeili-1024x541.jpg">
+              <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Hangzhou Mianbeili Historic Waterfront Cultural Complex" src="/wp-content/uploads/2026/12/case-05-main-1024x572.jpg">
                             <div class="absolute top-3 left-3 bg-primary-container text-on-primary font-label-sm text-label-sm px-2.5 py-1 uppercase">Solid Aluminum Cladding</div>
                             <div class="absolute top-3 right-3 bg-surface-container-lowest/90 backdrop-blur text-primary font-label-sm text-label-sm px-2.5 py-1">2023 // HANGZHOU, ZHEJIANG</div>
             </div>
@@ -718,7 +718,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
                 <div class="case-card bg-surface-container-lowest flex flex-col justify-between shadow-sm hover:shadow-md transition-all duration-300 group">
           <div class="case-card-body">
             <div class="case-card-media relative overflow-hidden aspect-[16/10]">
-              <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Deqing International Automobile Expo City &#038; Service Hub" src="/wp-content/uploads/2026/11/case_04_1-1024x602.jpg">
+              <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Deqing International Automobile Expo City &#038; Service Hub" src="/wp-content/uploads/2026/12/case-04-main-1024x602.jpg">
                             <div class="absolute top-3 left-3 bg-primary-container text-on-primary font-label-sm text-label-sm px-2.5 py-1 uppercase">Solid Aluminum Cladding</div>
                             <div class="absolute top-3 right-3 bg-surface-container-lowest/90 backdrop-blur text-primary font-label-sm text-label-sm px-2.5 py-1">2023 // DEQING, ZHEJIANG</div>
             </div>
@@ -757,7 +757,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
                 <div class="case-card bg-surface-container-lowest flex flex-col justify-between shadow-sm hover:shadow-md transition-all duration-300 group">
           <div class="case-card-body">
             <div class="case-card-media relative overflow-hidden aspect-[16/10]">
-              <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Chuzhou Vocational &#038; Technical College Campus" src="/wp-content/uploads/2026/11/real_photo_03_chuzhou-1024x573.jpg">
+              <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Chuzhou Vocational &#038; Technical College Campus" src="/wp-content/uploads/2026/12/case-03-main-1024x575.jpg">
                             <div class="absolute top-3 left-3 bg-primary-container text-on-primary font-label-sm text-label-sm px-2.5 py-1 uppercase">Louvers / Shading</div>
                             <div class="absolute top-3 right-3 bg-surface-container-lowest/90 backdrop-blur text-primary font-label-sm text-label-sm px-2.5 py-1">2023 // CHUZHOU, ANHUI</div>
             </div>
