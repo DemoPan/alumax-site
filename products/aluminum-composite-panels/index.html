@@ -138,6 +138,19 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 		event.stopPropagation();
 		window.parent.postMessage({ type: 'studio:preview-shortcuts:command-palette' }, hostOrigin);
 	}, true);
+	const openLinkInTab = (event) => {
+		if (!hostOrigin || !event.isTrusted || event.defaultPrevented || event.altKey || event.shiftKey) return;
+		const primary = apple ? event.metaKey && !event.ctrlKey : event.ctrlKey && !event.metaKey;
+		if (!(event.type === 'click' ? event.button === 0 && primary : event.button === 1)) return;
+		const link = event.composedPath().find((element) => element instanceof HTMLAnchorElement);
+		if (!link || !link.hasAttribute('href') || link.hasAttribute('download') || !URL.canParse(link.href)) return;
+		const url = new URL(link.href);
+		if (url.origin !== location.origin || !['http:', 'https:'].includes(url.protocol)) return;
+		event.preventDefault();
+		window.parent.postMessage({ type: 'studio:preview:open-link', url: url.href, navigationId }, hostOrigin);
+	};
+	document.addEventListener('click', openLinkInTab);
+	document.addEventListener('auxclick', openLinkInTab);
 })();</script></head>
 
 <body class="wp-singular product-template-default single single-product postid-25 wp-theme-alumax bg-surface font-body-md text-on-surface antialiased selection:bg-secondary selection:text-white">
@@ -841,7 +854,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
             action="/wp-admin/admin-post.php">
             <input type="hidden" name="action" value="alumax_inquiry">
             <input type="hidden" name="inquiry_page" value="Aluminum Composite Panels">
-            <input type="hidden" id="alumax_inquiry_nonce" name="alumax_inquiry_nonce" value="b8bf9788d4" /><input type="hidden" name="_wp_http_referer" value="/products/aluminum-composite-panels/" />            <div style="position:absolute;left:-9999px;top:-9999px;" aria-hidden="true">
+            <input type="hidden" id="alumax_inquiry_nonce" name="alumax_inquiry_nonce" value="5b0334e63b" /><input type="hidden" name="_wp_http_referer" value="/products/aluminum-composite-panels/" />            <div style="position:absolute;left:-9999px;top:-9999px;" aria-hidden="true">
               <input type="text" name="inquiry_website" tabindex="-1" autocomplete="off">
             </div>
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -999,7 +1012,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 <script>
 document.addEventListener('DOMContentLoaded', function () {
   if (!window.jspdf) return;
-  var DATA = {"product":"Aluminum Composite Panels","date":"2026-12-10","eyebrow":"Technical Specifications","title":"Product Parameters","tableTitle":"Aluminum Composite Panels Engineering Specifications","tableRef":"ASTM D1781 \/ EN 13501-1 \/ AAMA 2605","rows":[["Panel Thickness Range","2 mm, 3 mm, 4 mm, 5 mm, 6 mm, 8 mm, 10 mm (Customizable)"],["Standard Panel Widths","1,220 mm, 1,250 mm, 1,500 mm, 2,000 mm (Custom widths available)"],["Panel Length Range","Custom fabricated per architectural elevation design requirements (Standard: 2,440 mm, 3,050 mm \/ Custom up to 6,000 mm)"],["Color Customization","According to RAL Classic & Design international charts, Pantone, or customer sample matching"],["Aluminum Raw Material","High-quality aluminum series AA1100, AA3003, AA5005 (Skin caliber: 0.20 mm to 0.50 mm)"],["Surface Coating Standards","Architectural-grade 70% PVDF fluoropolymer and powder coating systems (AAMA 2605 & ASTM compliant)"],["Coating Types & Finishes","PVDF (Fluorocarbon), Polyester (PE), Acrylic, Textured\/Stucco (Shark-Skin), Brushed, Mirror, Multi-Color, Chameleon, Scratch-Resistant, Antibacterial, Anti-Static"],["Core Material Options","Standard Polyethylene (PE) Core, Fire-Retardant (FR) Core, A2 Non-Combustible Mineral Core"],["180\u00b0 Drum Peel Adhesion","\u2265 9.0 N\/mm (ASTM D1781 standard requirement \u2265 4.0 N\/mm)"],["Reaction to Fire Rating","Class A1 \/ A2 GB 8624 \/ EN 13501-1"],["Fabrication Capabilities","Cutting, routing, V-grooving, right-angle folding, cold bending, curving, stamping, riveting, bolting"],["Architectural Warranty","15\u201320 Year Manufacturer Warranty against delamination, peeling, and color fading (PVDF)"]],"cards":[]};
+  var DATA = {"product":"Aluminum Composite Panels","date":"2026-12-13","eyebrow":"Technical Specifications","title":"Product Parameters","tableTitle":"Aluminum Composite Panels Engineering Specifications","tableRef":"ASTM D1781 \/ EN 13501-1 \/ AAMA 2605","rows":[["Panel Thickness Range","2 mm, 3 mm, 4 mm, 5 mm, 6 mm, 8 mm, 10 mm (Customizable)"],["Standard Panel Widths","1,220 mm, 1,250 mm, 1,500 mm, 2,000 mm (Custom widths available)"],["Panel Length Range","Custom fabricated per architectural elevation design requirements (Standard: 2,440 mm, 3,050 mm \/ Custom up to 6,000 mm)"],["Color Customization","According to RAL Classic & Design international charts, Pantone, or customer sample matching"],["Aluminum Raw Material","High-quality aluminum series AA1100, AA3003, AA5005 (Skin caliber: 0.20 mm to 0.50 mm)"],["Surface Coating Standards","Architectural-grade 70% PVDF fluoropolymer and powder coating systems (AAMA 2605 & ASTM compliant)"],["Coating Types & Finishes","PVDF (Fluorocarbon), Polyester (PE), Acrylic, Textured\/Stucco (Shark-Skin), Brushed, Mirror, Multi-Color, Chameleon, Scratch-Resistant, Antibacterial, Anti-Static"],["Core Material Options","Standard Polyethylene (PE) Core, Fire-Retardant (FR) Core, A2 Non-Combustible Mineral Core"],["180\u00b0 Drum Peel Adhesion","\u2265 9.0 N\/mm (ASTM D1781 standard requirement \u2265 4.0 N\/mm)"],["Reaction to Fire Rating","Class A1 \/ A2 GB 8624 \/ EN 13501-1"],["Fabrication Capabilities","Cutting, routing, V-grooving, right-angle folding, cold bending, curving, stamping, riveting, bolting"],["Architectural Warranty","15\u201320 Year Manufacturer Warranty against delamination, peeling, and color fading (PVDF)"]],"cards":[]};
   // jsPDF default font only supports Latin-1; lazy load CJK font if needed
   var FONT_URL = 'https://cdn.jsdelivr.net/gh/StellarCN/scp_zh@master/fonts/SimHei.ttf';
   var fontPromise = null;
@@ -1288,10 +1301,10 @@ document.addEventListener('DOMContentLoaded', function () {
             <!-- Header Text: Follow Us with comfortable vertical breathing room -->
             <div class="font-headline-sm text-xs text-white uppercase font-bold tracking-wider mb-3.5">
               Follow Us            </div>
-            <!-- Social Icons Grid: 4 per row (2 rows for 8 icons) -->
+            <!-- Social Icons Grid: 3 per row (2 rows for 6 icons) -->
             <div class="w-full bg-[#07131e]/90 border border-white/10 rounded-2xl p-3 shadow-lg">
-              <div class="grid grid-cols-4 gap-x-1.5 gap-y-3">
-                                <a href="https://www.instagram.com/aluviona_facades" target="_blank" rel="noopener noreferrer"
+              <div class="grid grid-cols-3 gap-x-1.5 gap-y-3">
+                                <a href="https://www.instagram.com/aluviona/" target="_blank" rel="noopener noreferrer"
                    aria-label="Aluviona on Instagram"
                    class="group flex flex-col items-center justify-center focus:outline-none transition-transform" title="Instagram">
                   <div class="relative icon-bounce flex items-center justify-center">
@@ -1321,7 +1334,7 @@ document.addEventListener('DOMContentLoaded', function () {
                   <span class="text-[10px] text-slate-400 mt-1 font-medium group-hover:text-red-400 transition-colors tracking-tight text-center">
                     YouTube                  </span>
                 </a>
-                                <a href="https://x.com/aluviona" target="_blank" rel="noopener noreferrer"
+                                <a href="https://x.com/aluviona_x" target="_blank" rel="noopener noreferrer"
                    aria-label="Aluviona on X (Twitter)"
                    class="group flex flex-col items-center justify-center focus:outline-none transition-transform" title="X (Twitter)">
                   <div class="relative icon-bounce flex items-center justify-center">
@@ -1331,7 +1344,7 @@ document.addEventListener('DOMContentLoaded', function () {
                   <span class="text-[10px] text-slate-400 mt-1 font-medium group-hover:text-white transition-colors tracking-tight text-center">
                     X                  </span>
                 </a>
-                                <a href="https://www.facebook.com/aluviona" target="_blank" rel="noopener noreferrer"
+                                <a href="https://www.facebook.com/aluviona/" target="_blank" rel="noopener noreferrer"
                    aria-label="Aluviona on Facebook"
                    class="group flex flex-col items-center justify-center focus:outline-none transition-transform" title="Facebook">
                   <div class="relative icon-bounce flex items-center justify-center">
@@ -1340,16 +1353,6 @@ document.addEventListener('DOMContentLoaded', function () {
                   </div>
                   <span class="text-[10px] text-slate-400 mt-1 font-medium group-hover:text-blue-400 transition-colors tracking-tight text-center">
                     FB                  </span>
-                </a>
-                                <a href="https://www.linkedin.com/company/aluviona/" target="_blank" rel="noopener noreferrer"
-                   aria-label="Aluviona on LinkedIn"
-                   class="group flex flex-col items-center justify-center focus:outline-none transition-transform" title="LinkedIn">
-                  <div class="relative icon-bounce flex items-center justify-center">
-                    <img src="/wp-content/themes/alumax/assets/images/social/linkedin.png" alt="LinkedIn"
-                         class="w-8 h-8 object-contain drop-shadow-md group-hover:scale-105 transition-transform">
-                  </div>
-                  <span class="text-[10px] text-slate-400 mt-1 font-medium group-hover:text-sky-400 transition-colors tracking-tight text-center">
-                    LinkedIn                  </span>
                 </a>
                                 <a href="https://wa.me/8618930079759" target="_blank" rel="noopener noreferrer"
                    aria-label="Aluviona on WhatsApp"
@@ -1360,16 +1363,6 @@ document.addEventListener('DOMContentLoaded', function () {
                   </div>
                   <span class="text-[10px] text-slate-400 mt-1 font-medium group-hover:text-emerald-400 transition-colors tracking-tight text-center">
                     WA                  </span>
-                </a>
-                                <a href="https://line.me/ti/p/~aluviona" target="_blank" rel="noopener noreferrer"
-                   aria-label="Aluviona on LINE"
-                   class="group flex flex-col items-center justify-center focus:outline-none transition-transform" title="LINE">
-                  <div class="relative icon-bounce flex items-center justify-center">
-                    <img src="/wp-content/themes/alumax/assets/images/social/line.png" alt="LINE"
-                         class="w-8 h-8 object-contain drop-shadow-md group-hover:scale-105 transition-transform">
-                  </div>
-                  <span class="text-[10px] text-slate-400 mt-1 font-medium group-hover:text-emerald-400 transition-colors tracking-tight text-center">
-                    LINE                  </span>
                 </a>
                               </div>
             </div>
